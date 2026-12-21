@@ -1,3 +1,5 @@
+Sau khi giải nén, truy cập terminal VS code đường dẫn: PS D:\ARTA_FSW26_test7\ARTA_FSW26_test6>
+
 Bước 1: Cài phần mềm nền (chỉ làm 1 lần trên máy mới)
 Python 3.13 (hỗ trợ 3.11–3.13): tải từ [https://www.python.org/downloads/](https://www.python.org/downloads/). Lúc cài bắt buộc tích chọn Add python.exe to PATH. Kiểm tra đã có Python bằng:
 py -0p
